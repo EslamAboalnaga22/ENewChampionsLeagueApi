@@ -4,6 +4,14 @@
 
 ---
 
+## 🎥 Project Showcase
+
+Check out my LinkedIn post to see the project in action:
+
+🔗 [View Project on LinkedIn](https://lnkd.in/p/enkMuQRv)
+
+---
+
 ## 🚀 Core Functionality
 
 - **Automated League Draw:** Input all 36 participating teams with their rank and let the API generate the full fixture list according to the new league phase regulations.
